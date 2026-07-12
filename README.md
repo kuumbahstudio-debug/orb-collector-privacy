@@ -2,7 +2,7 @@
 
 **Last updated: July 9, 2026**
 
-GloCatch is a mobile game developed by Kuumbah Studios.
+GloCatch is a mobile game published under the developer name Kuumbah Studios.
 
 ## Data Collection
 
