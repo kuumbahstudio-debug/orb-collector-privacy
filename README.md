@@ -1,12 +1,12 @@
-# Privacy Policy for Orb Collector
+# Privacy Policy for GloCatch
 
 **Last updated: July 9, 2026**
 
-Orb Collector is a mobile game developed by Kuumbah Studios.
+GloCatch is a mobile game developed by Kuumbah Studios.
 
 ## Data Collection
 
-Orb Collector does not collect, store, transmit, or share personal data or user information.
+GloCatch does not collect, store, transmit, or share personal data or user information.
 
 ## Local Data Storage
 
@@ -14,15 +14,15 @@ The game stores the player's best score locally on the user's device. This infor
 
 ## Accounts and Sign-In
 
-Orb Collector does not require users to create an account or sign in.
+GloCatch does not require users to create an account or sign in.
 
 ## Advertising and Analytics
 
-Orb Collector does not contain advertisements and does not use analytics or tracking technologies.
+GloCatch does not contain advertisements and does not use analytics or tracking technologies.
 
 ## Third-Party Sharing
 
-Orb Collector does not share user data with third parties.
+GloCatch does not share user data with third parties.
 
 ## Changes to This Privacy Policy
 
